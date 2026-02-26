@@ -1,0 +1,4 @@
+pyserial>=3.5
+pytest>=7.4
+pytest-mock>=3.11
+
